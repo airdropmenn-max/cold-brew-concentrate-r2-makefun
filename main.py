@@ -1,4 +1,12 @@
-"""Cold brew concentrate recipe: writes entry.txt, no trailing newline."""
+"""Cold brew concentrate recipe: writes entry.txt, no trailing newline.
+
+Ratio audit for the recipe below:
+- Steep: 75g coffee in 600g water is a 1:8 concentrate.
+- Serve: 100g concentrate plus 100g water is a 1:1 dilution.
+- Cup: the two steps together land near 1:16, a balanced strength.
+- Fridge steeping at 4C for 24h keeps extraction clean and sweet.
+- Never squeezing the grounds keeps bitter fines out of the cup.
+"""
 
 import os
 
